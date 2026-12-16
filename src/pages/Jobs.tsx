@@ -17,47 +17,14 @@ const openings: Opening[] = [
     title: "PhD Position",
     deadline: (
       <>
-        <span className="font-semibold text-amber-600">Applications OPENING SOON</span>
+        <span className="font-semibold text-[#4b9b63]">Applications OPEN NOW</span>
         <br />
-        Applications <strong>open:</strong> <strong>14.12.2026</strong>
+        Application <strong>deadline:</strong> <strong>14.01.2027, 14:00 CET</strong>
+        <br />
+        Starting date: <strong>1 February 2027</strong>
       </>
     ),
-  },
-  {
-    title: "AI Scientist",
-    deadline: (
-      <>
-        <span className="font-semibold text-red-600">Applications CLOSED</span>
-        <br />
-        Selection in progress
-        <br />
-        Preferred start: <strong>January 2027</strong>
-      </>
-    ),
-  },
-  {
-    title: "Postdoc in Statistical Genetics",
-    deadline: (
-      <>
-        <span className="font-semibold text-red-600">Applications CLOSED</span>
-        <br />
-        Selection in progress
-        <br />
-        Preferred start: <strong>January 2027</strong>
-      </>
-    ),
-  },
-  {
-    title: "Postdoc in AI for Biomedicine",
-    deadline: (
-      <>
-        <span className="font-semibold text-red-600">Applications CLOSED</span>
-        <br />
-        Selection in progress
-        <br />
-        Preferred start: <strong>January 2027</strong>
-      </>
-    ),
+    href: "/jobs/phd-proteomics-genetics",
   },
 ];
 
